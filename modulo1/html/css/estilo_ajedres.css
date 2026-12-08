@@ -1,0 +1,28 @@
+body {
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+.tablero {
+    width: 480px;
+    height: 480px;
+    margin: 40px auto;
+    border: 3px solid black;
+}
+
+.fila {
+    display: flex;
+    height: 60px;
+}
+
+.blanca {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+}
+
+.negra {
+    width: 60px;
+    height: 60px;
+    background-color: black;
+}

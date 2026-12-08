@@ -1,0 +1,15 @@
+/* css/estilo2.css */
+body {
+    background-color: #70e570;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 32px;
+}
+
+p {
+    color: rgb(53%, 81%, 92%);
+    font-size: 18px;
+}

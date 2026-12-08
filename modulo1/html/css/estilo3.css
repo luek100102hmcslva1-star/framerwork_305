@@ -1,0 +1,10 @@
+/* css/estilo3.css */
+#titulo {
+    color: navy;
+    font-size: 32px;
+}
+
+.destacado {
+    background-color: gold;
+    padding: 8px;
+}

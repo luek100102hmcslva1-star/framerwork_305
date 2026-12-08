@@ -1,0 +1,41 @@
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.ficha {
+  width: 64px;
+  height: 128px;
+  background-color: #f7f5ee;
+  border: 2px solid #9aa0a6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.mitad {
+  position: relative;
+  height: 62px;
+  box-sizing: border-box;
+}
+
+.mitad:first-child {
+  border-bottom: 2px solid #9aa0a6;
+}
+
+.punto {
+  position: relative;
+  font-size: 28px;
+  line-height: 14px;
+  color: #1f2d3d;
+}
+
+.p1 { top: 24px; left: 25px; }
+
+.c1 { top: 6px; left: 10px; letter-spacing: 8px; }
+.c2 { top: 8px; left: 25px; }
+.c3 { top: 10px; left: 11px; letter-spacing: 7px; }
+
+.t1 { top: 7px; left: 10px; }
+.t2 { top: 8px; left: 25px; }
+.t3 { top: 9px; left: 40px; }

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Pedidos</h1>
+<table>
+<tr><th>Número</th><th>Producto</th><th>Cantidad</th></tr>
+{% for pedido in pedidos %}
+<tr><td>{{ pedido.id }}</td><td>{{ pedido.producto }}</td><td>{{ pedido.cantidad }}</td></tr>
+{% else %}
+<tr><td colspan="3">Sin pedidos</td></tr>
+{% endfor %}
+</table>
+{% endblock %}
